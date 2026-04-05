@@ -1,0 +1,9 @@
+ {
+  "name": "simple-media-player",
+  "version": "0.1.0",
+  "dependencies": [
+    "qtbase",
+    "qtmultimedia"
+  ]
+}
+
